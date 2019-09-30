@@ -6,6 +6,7 @@ At iWave Systems, a leading FPGA design house based in Bangalore, we have expend
 iWave also provides comprehensive Zynq® UltraScale+™MPSoC development platforms for an immediate evaluation of AI/ML applications. 
 Xilinx/DeePhi core platforms for AI/ML inference in iWave’s Zynq® UltraScale+™MPSoC SOM
 ![Xilinx/DeePhi core platforms for AI/ML inference in iWave’s Zynq® UltraScale+™MPSoC SOM](https://www.iwavesystems.com/media/wysiwyg/ml_ai_pic_2.png)
+
 The image shows a representation of AI/ML acceleration on iWave’s Zynq UltraScale+ MPSoC development kit using Xilinx /Deephi core platforms for object detection, human detection, pose estimation and face detection.
 
 The Zynq UltraScale+ MPSoC SOM features an intelligent blend of MPSoC and FPGA functionality in an ARM® + Xilinx FPGA architecture that forms a highly integrated & powerful embedded platform for edge applications. The heterogeneous ARM® multicore processors complement the edge applications with high-performance non-real-time processing such as system boot, peripherals management, server communication, etc., while offloading the FPGA to execute critical real-time tasks using Deephi algorithms.
